@@ -1,0 +1,55 @@
+import type { ShopeeExportRow } from "@/lib/shopee-workbook";
+
+// Sample registration roster rows (fictional people) shown for any selected date.
+export function mockShopeeExport(date: string): ShopeeExportRow[] {
+  return [
+    {
+      work_date: date,
+      warehouse_name: "Weishi Warehouse / 威獅倉",
+      start_time: "08:00",
+      end_time: "16:00",
+      agency_name: "Hive Capital Dispatch",
+      full_name: "Alex Morgan",
+      chinese_name: "",
+      phone: "0912345678",
+      gender: "M",
+      date_of_birth: "1995-06-12",
+      arc_number: "A123456789",
+      nationality: "Philippines",
+      permit_expiry: "2027-03-31",
+      arc_expiry: "2027-06-30",
+    },
+    {
+      work_date: date,
+      warehouse_name: "Guanyin Warehouse / 觀音倉",
+      start_time: "17:00",
+      end_time: "23:00",
+      agency_name: "Hive Capital Dispatch",
+      full_name: "Maria Santos",
+      chinese_name: "",
+      phone: "0923456789",
+      gender: "F",
+      date_of_birth: "1998-02-20",
+      arc_number: "B234567890",
+      nationality: "Philippines",
+      permit_expiry: "2027-08-15",
+      arc_expiry: "2027-09-01",
+    },
+    {
+      work_date: date,
+      warehouse_name: "Dayuan Warehouse / 大園倉",
+      start_time: "08:00",
+      end_time: "16:00",
+      agency_name: "Hive Capital Dispatch",
+      full_name: "Nguyen Van An",
+      chinese_name: "阮文安",
+      phone: "0934567890",
+      gender: "M",
+      date_of_birth: "1993-11-05",
+      arc_number: "C345678901",
+      nationality: "Vietnam",
+      permit_expiry: "2027-01-20",
+      arc_expiry: "2027-02-28",
+    },
+  ];
+}

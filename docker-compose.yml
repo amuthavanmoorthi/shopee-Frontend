@@ -1,0 +1,9 @@
+name: shopee-frontend
+
+services:
+  web:
+    build: .
+    image: shopee-frontend-web
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8080}:80"
